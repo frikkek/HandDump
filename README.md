@@ -37,6 +37,7 @@ O Windows SmartScreen pode avisar porque o executável não tem assinatura digit
 - Tela simples: cole o link e escolha Vídeo, Música ou Capa com um clique (a tela completa
   continua disponível). Playlists com milhares de itens, cada um com seu progresso.
 - Baixe só um trecho (início e fim em horas, minutos e segundos), com corte exato.
+- Salve um quadro do vídeo (o segundo que você escolher) em PNG ou JPG, na maior resolução, sem baixar o vídeo.
 - **Converter:** áudio (MP3, M4A, OGG, Opus, FLAC, WAV), vídeo (MP4, MKV, WebM, MOV, AVI, GIF) e
   imagem (PNG, JPG, WebP, ICO, GIF, BMP), inclusive MP4 para MP3 e MP3 para MP4 com a capa na tela.
 - **Editar metadados:** todos os campos, a letra e a capa de músicas e vídeos, sem recompressão.
