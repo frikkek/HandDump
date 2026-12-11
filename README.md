@@ -21,6 +21,10 @@ Baixe a versão mais recente em **[Releases](../../releases/latest)**:
 O Windows SmartScreen pode avisar porque o executável não tem assinatura digital: clique em
 **Mais informações → Executar assim mesmo**.
 
+**Android (celular):** baixe `HandDump-<versão>-android.apk` na versão
+**[Android](../../releases?q=android&expanded=true)** (as versões com nome "HandDump Android"). Android 10 ou
+mais novo. Instale uma vez; as próximas atualizações aparecem dentro do próprio app.
+
 ## O que ele faz
 
 - **YouTube e YouTube Music:** vídeo em todas as resoluções oferecidas (MP4 sem recompressão),
@@ -82,6 +86,10 @@ Get the latest version from **[Releases](../../releases/latest)**:
 
 Windows SmartScreen may warn you because the executable is not digitally signed: click
 **More info → Run anyway**.
+
+**Android (phone):** get `HandDump-<version>-android.apk` from the
+**[Android](../../releases?q=android&expanded=true)** release (named "HandDump Android"). Android 10 or newer.
+Install it once; later updates show up inside the app.
 
 ### Features
 
