@@ -2,28 +2,28 @@
 
 **Português** · [English](#english)
 
-Aplicativo para Windows 10/11 que baixa vídeo, áudio, capas e metadados direto da fonte, sem
+Aplicativo para Windows 10/11 e Android que baixa vídeo, áudio, capas e metadados direto da fonte, sem
 recompressão e sem contornar DRM, login ou paywall.
 
 ![HandDump](imagens/tela-pt.png)
 
 ## Download
 
-Baixe a versão mais recente em **[Releases](../../releases/latest)**:
+Baixe a versão mais recente, para Windows e Android, em **[Releases](../../releases/latest)**:
 
 | Arquivo | Para quem |
 |---|---|
 | `HandDump-<versão>-Setup.exe` | **Instalador.** Cria atalhos no Menu Iniciar e um desinstalador. |
 | `HandDump-<versão>-Portatil.exe` | **Portátil.** Um único arquivo, não precisa instalar. |
 | `HandDump-<versão>-Portatil.zip` | O portátil com o LEIA-ME e as licenças. |
-| `SHA256SUMS.txt` | Somas para conferir se os arquivos chegaram íntegros. |
+| `HandDump-<versão>-android.apk` | **Android** 10 ou mais novo (celular). |
+| `SHA256SUMS.txt` e `SHA256SUMS-android.txt` | Somas para conferir se os arquivos chegaram íntegros. |
 
 O Windows SmartScreen pode avisar porque o executável não tem assinatura digital: clique em
 **Mais informações → Executar assim mesmo**.
 
-**Android (celular):** baixe `HandDump-<versão>-android.apk` na versão
-**[Android](../../releases?q=android&expanded=true)** (as versões com nome "HandDump Android"). Android 10 ou
-mais novo. Instale uma vez; as próximas atualizações aparecem dentro do próprio app.
+**Android (celular):** abra o `.apk` no celular e instale uma vez; as próximas atualizações aparecem dentro do
+próprio app. O número da versão do Android é diferente do número da versão do Windows.
 
 ## O que ele faz
 
@@ -68,28 +68,28 @@ licenças estão em [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
 
 ## English
 
-Windows 10/11 app that downloads video, audio, covers and metadata straight from the source,
+Windows 10/11 and Android app that downloads video, audio, covers and metadata straight from the source,
 without re-encoding and without bypassing DRM, logins or paywalls.
 
 ![HandDump](imagens/screen-en.png)
 
 ### Download
 
-Get the latest version from **[Releases](../../releases/latest)**:
+Get the latest version, for Windows and Android, from **[Releases](../../releases/latest)**:
 
 | File | What it is |
 |---|---|
 | `HandDump-<version>-Setup.exe` | **Installer.** Adds Start menu shortcuts and an uninstaller. |
 | `HandDump-<version>-Portatil.exe` | **Portable.** A single file, no installation needed. |
 | `HandDump-<version>-Portatil.zip` | The portable app with the readme and licenses. |
-| `SHA256SUMS.txt` | Checksums to verify the downloads. |
+| `HandDump-<version>-android.apk` | **Android** 10 or newer (phone). |
+| `SHA256SUMS.txt` and `SHA256SUMS-android.txt` | Checksums to verify the downloads. |
 
 Windows SmartScreen may warn you because the executable is not digitally signed: click
 **More info → Run anyway**.
 
-**Android (phone):** get `HandDump-<version>-android.apk` from the
-**[Android](../../releases?q=android&expanded=true)** release (named "HandDump Android"). Android 10 or newer.
-Install it once; later updates show up inside the app.
+**Android (phone):** open the `.apk` on your phone and install it once; later updates show up inside the app.
+The Android version number is different from the Windows one.
 
 ### Features
 
